@@ -1,0 +1,15 @@
+[project]
+name = "hallonalmanackan"
+version = "0"
+requires-python = ">=3.12"
+dependencies = [
+    "django",
+    "gunicorn",
+    "iommi",
+    "python-dateutil",
+    "mysqlclient",
+    "requests",
+]
+
+[tool.uv]
+package = false
